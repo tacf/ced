@@ -1,0 +1,7 @@
+file(READ "${INPUT}" shader)
+string(REPLACE "\\" "\\\\" shader "${shader}")
+string(REPLACE "\"" "\\\"" shader "${shader}")
+string(REPLACE "?" "\\?" shader "${shader}")
+string(REPLACE "\r" "\\r" shader "${shader}")
+string(REPLACE "\n" "\\n\"\n    \"" shader "${shader}")
+file(WRITE "${OUTPUT}" "static const char ${SYMBOL}[] =\n    \"${shader}\";\n")
