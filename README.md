@@ -11,3 +11,7 @@ Main thing was experimenting with tilling and in particular SDF based drawing.
 make
 make run
 ```
+
+---
+
+![showcase](./static/showcase.gif)
